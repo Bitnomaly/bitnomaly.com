@@ -64,6 +64,7 @@ function start() {
   const eye = { x: 0, y: 0 }, goal = { x: 0, y: 0 }, lamp = { x: .62, y: .5 }, aim = { x: .62, y: .5 }; let touched = 0, running = false, loaded = "", seen = true;
   const point = e => { goal.x = e.clientX / innerWidth - .5; goal.y = e.clientY / innerHeight - .5; aim.x = e.clientX / innerWidth; aim.y = e.clientY / innerHeight; touched = performance.now(); };
   addEventListener("pointermove", point, { passive: true }); addEventListener("pointerdown", point, { passive: true });
+  addEventListener("touchmove", e => point(e.touches[0]), { passive: true });       // while a finger scrolls, the pointer events stop
   function frame(now) {
     running = seen && !document.hidden; if (!running) return;
     if (loaded !== img.currentSrc && img.complete && img.naturalWidth) { loaded = img.currentSrc; texture(0, img); }
