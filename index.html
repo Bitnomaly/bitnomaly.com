@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alley Purrsuit by Bitnomaly Enterprise</title>
+<meta name="description" content="Alley Purrsuit is a cartoon chase through Paris at night. One Hunter, four Prey, and then the power goes out. Made by Bitnomaly Enterprise, a tiny studio.">
+<meta name="theme-color" content="#0b0a1c">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="img/touch-icon.png">
+<link rel="preload" href="fonts/lilita-one.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className = "js"</script>
+<script src="night.js" defer></script>
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#top"><img src="img/cat.webp" width="448" height="472" alt=""><span>Bitnomaly Enterprise</span></a>
+  <nav aria-label="Page">
+    <a href="#game">The game</a>
+    <a href="#purris">Purris</a>
+    <a href="#studio">The studio</a>
+  </nav>
+</header>
+
+<main>
+<!-- One long shot: evening, then the story, then the power goes out. night.js moves it while you scroll -->
+<section class="shot" id="top">
+  <div class="stage">
+    <picture class="plate">
+      <source media="(max-aspect-ratio: 4/5)" type="image/avif" srcset="img/square-phone-828.avif 828w, img/square-phone-1296.avif 1296w" sizes="100vw">
+      <source media="(max-aspect-ratio: 4/5)" type="image/webp" srcset="img/square-phone-828.webp 828w, img/square-phone-1296.webp 1296w" sizes="100vw">
+      <source type="image/avif" srcset="img/square-1280.avif 1280w, img/square-1920.avif 1920w, img/square-2560.avif 2560w, img/square-3840.avif 3840w" sizes="max(100vw, 178vh)">
+      <img src="img/square-1920.webp" srcset="img/square-1280.webp 1280w, img/square-1920.webp 1920w, img/square-2560.webp 2560w, img/square-3840.webp 3840w" sizes="max(100vw, 178vh)" width="3840" height="2160" fetchpriority="high" alt="A cartoon square in Paris at dusk: a fountain, warm street lamps, a café and a red car on wet cobblestones">
+    </picture>
+    <canvas aria-hidden="true"></canvas>
+    <div class="shade" aria-hidden="true"></div>
+
+    <div class="act one">
+      <h1>Alley <br>Purrsuit</h1>
+      <p>A cartoon chase through Paris, until the lights go out.</p>
+      <a class="button" href="#game">See what happens</a>
+      <!-- Place for the wishlist button. When there's a link, it takes the place of the button above:
+      <a class="button" href="LINK">Wishlist on Steam</a> -->
+    </div>
+    <div class="act two" id="game">
+      <h2>Four Prey want the lights out.</h2>
+      <p>So they win claw machines, stack baguettes and dance. One Hunter would like them to stop.</p>
+    </div>
+    <div class="act three">
+      <h2>Careful what you wish for.</h2>
+      <p>Only the headlamps are left, and everybody runs for the exit.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Place for the cast, as soon as the renders are there (see-through pictures, same light). Styles are ready:
+<section class="cast" id="cast">
+  <h2>Four who run.<br>One who doesn't have to.</h2>
+  <ul>
+    <li><img src="img/cast-1.webp" alt="" loading="lazy"></li>
+  </ul>
+</section> -->
+
+<section class="purris" id="purris">
+  <h2>Welcome to Purris</h2>
+  <figure class="cafe">
+    <picture><source type="image/avif" srcset="img/cafe-640.avif 640w, img/cafe-1100.avif 1100w" sizes="(max-width: 800px) 100vw, 44vw">
+    <img src="img/cafe-1100.webp" srcset="img/cafe-640.webp 640w, img/cafe-1100.webp 1100w" sizes="(max-width: 800px) 100vw, 44vw" width="1100" height="1340" loading="lazy" alt="A café with striped umbrellas and a wheel of cheese as big as a table"></picture>
+    <figcaption>The café. Table for four, cheese for forty.</figcaption>
+  </figure>
+  <figure class="car">
+    <picture><source type="image/avif" srcset="img/car-640.avif 640w, img/car-1400.avif 1400w" sizes="(max-width: 800px) 100vw, 50vw">
+    <img src="img/car-1400.webp" srcset="img/car-640.webp 640w, img/car-1400.webp 1400w" sizes="(max-width: 800px) 100vw, 50vw" width="1400" height="816" loading="lazy" alt="A small red car with its headlights on, parked on wet cobblestones"></picture>
+    <figcaption>The car. Good to hide behind, bad to drive.</figcaption>
+  </figure>
+  <figure class="gate">
+    <picture><source type="image/avif" srcset="img/gate-640.avif 640w, img/gate-1400.avif 1400w" sizes="(max-width: 800px) 100vw, 40vw">
+    <img src="img/gate-1400.webp" srcset="img/gate-640.webp 640w, img/gate-1400.webp 1400w" sizes="(max-width: 800px) 100vw, 40vw" width="1400" height="860" loading="lazy" alt="An iron gate with a cat on top and the word Purris, in front of a pink evening sky"></picture>
+    <figcaption>The gate. Closed, of course.</figcaption>
+  </figure>
+</section>
+
+<section class="studio" id="studio">
+  <div class="words">
+    <img class="cat" src="img/cat.webp" width="448" height="472" loading="lazy" alt="The Bitnomaly cat">
+    <h2>A tiny studio with a big name</h2>
+    <p>Bitnomaly Enterprise sounds like forty floors and a fountain. So far, we have the fountain.</p>
+    <p>Alley Purrsuit is in development for PC. We show it when it's ready.</p>
+    <!-- Contact. When there's an approved address, put it here:
+    <p><a href="mailto:ADDRESS">ADDRESS</a></p> -->
+  </div>
+  <picture class="fountain"><source type="image/avif" srcset="img/fountain-640.avif 640w, img/fountain-830.avif 830w" sizes="(max-width: 800px) 100vw, 45vw">
+  <img src="img/fountain-830.webp" srcset="img/fountain-640.webp 640w, img/fountain-830.webp 830w" sizes="(max-width: 800px) 100vw, 45vw" width="830" height="890" loading="lazy" alt="The fountain on the square, with bright blue water"></picture>
+</section>
+</main>
+
+<footer>
+  <span>Bitnomaly Enterprise</span>
+  <!-- Place for the imprint and the privacy page. Empty until it is decided:
+  <a href="imprint.html">Imprint</a> <a href="privacy.html">Privacy</a> -->
+</footer>
+</body>
+</html>
