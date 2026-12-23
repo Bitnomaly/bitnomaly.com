@@ -1,6 +1,6 @@
 # bitnomaly.com
 
-The website of Bitnomaly Enterprise. Plain HTML, CSS and a little JavaScript. No framework, no build step, no cookies, nothing from other servers.
+The website of Bitnomaly Gaming Studio. Plain HTML, CSS and a little JavaScript. No framework, no build step, no cookies, nothing from other servers.
 
 | File | What it is |
 |---|---|

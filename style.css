@@ -1,4 +1,4 @@
-/* Bitnomaly Enterprise. Everything is lit like the square at dusk: indigo shadows, lamp light, cream letters. */
+/* Bitnomaly Gaming Studio. Everything is lit like the square at dusk: indigo shadows, lamp light, cream letters. */
 @font-face { font-family: Lilita; src: url(fonts/lilita-one.ttf) format("truetype"); font-display: swap; }
 @font-face { font-family: Montserrat; src: url(fonts/montserrat.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
 :root {
@@ -63,6 +63,7 @@ h1 { font-size: clamp(4.4rem, min(10.4vw, 22vh), 13rem); line-height: .86; color
 .studio { position: relative; display: grid; grid-template-columns: 1fr 1fr; align-items: center; min-height: 100svh; background: linear-gradient(var(--night), var(--indigo) 40%, var(--night)); }
 .studio .words { padding: var(--gap) 0 var(--gap) var(--edge); max-width: 46rem; position: relative; z-index: 2; }
 .studio .cat { width: clamp(84px, 8vw, 132px); height: auto; margin-bottom: 1.4rem; }
+.studio h2 { font-size: clamp(2.75rem, 1.3rem + 4vw, 5.5rem); }
 .studio p { margin-top: 1.3em; color: var(--soft); max-width: 27em; }
 .fountain { align-self: stretch; position: relative; }
 .fountain img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; -webkit-mask: linear-gradient(to right, transparent 4%, rgb(0 0 0 / .25) 20%, #000 56%), linear-gradient(transparent 3%, #000 30% 70%, transparent 97%); -webkit-mask-composite: source-in; mask: linear-gradient(to right, transparent 4%, rgb(0 0 0 / .25) 20%, #000 56%), linear-gradient(transparent 3%, #000 30% 70%, transparent 97%); mask-composite: intersect; }
