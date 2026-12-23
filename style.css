@@ -39,6 +39,7 @@ a { color: inherit; }
 .js .two, .js .three { opacity: 0; visibility: hidden; }
 .act h2 { max-width: 11em; }
 h1 { font-size: clamp(4.4rem, min(10.4vw, 22vh), 13rem); line-height: .86; color: var(--cream); background: linear-gradient(#fff8e8 18%, #ffd98f 62%, #f4a24a 96%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; padding-bottom: .1em; margin-bottom: -.06em; filter: drop-shadow(0 .035em 0 #5b1524) drop-shadow(0 .09em .14em rgb(8 6 24 / .75)); }
+.one span { white-space: nowrap; }
 .one p { font-size: 1.12em; font-weight: 600; text-shadow: 0 1px 16px rgb(11 10 28 / .9); }
 .button { display: inline-grid; place-items: center; width: min(320px, 80vw); aspect-ratio: 760 / 195; margin-top: 1.3em; background: url(img/play0.webp) 0 0 / 100% 100%; font: 400 1.45rem/1 Lilita, sans-serif; text-decoration: none; text-shadow: 0 2px 0 rgb(60 6 14 / .7); transition: translate .18s; }
 .button:hover { background-image: url(img/play1.webp); translate: 0 -2px; }
@@ -49,16 +50,14 @@ h1 { font-size: clamp(4.4rem, min(10.4vw, 22vh), 13rem); line-height: .86; color
 .cast ul { list-style: none; padding: 0; margin-top: 5vw; display: flex; justify-content: center; align-items: flex-end; }
 .cast li { flex: 1 1 0; margin: 0 -2.5vw; }
 
-/* ---- Purris ---- */
-.purris { padding: var(--gap) var(--edge); display: grid; grid-template-columns: 45fr 55fr; column-gap: clamp(24px, 4vw, 80px); row-gap: clamp(40px, 6vw, 110px); }
-.purris h2 { grid-column: 2; align-self: end; }
-.purris picture { display: block; overflow: hidden; border-radius: 10px; }
-.purris img { width: 100%; height: auto; }
-.purris figcaption { margin-top: 16px; color: var(--soft); font-size: .92em; }
-.cafe { grid-column: 1; grid-row: 1 / span 3; align-self: start; position: sticky; top: 7vh; }
-.car { grid-column: 2; margin-right: calc(var(--edge) * -1); }
-.car picture { border-radius: 10px 0 0 10px; }
-.gate { grid-column: 2; width: 78%; }
+/* ---- the city ---- */
+.city { padding: var(--gap) 0; display: grid; grid-template-columns: 44fr 56fr; gap: clamp(12px, 1.4vw, 28px); }
+.city .words { grid-column: 1 / -1; padding: 0 var(--edge); margin-bottom: clamp(28px, 4vw, 72px); }
+.city .words p { color: var(--soft); margin-top: .9em; }
+.city figure, .city picture { display: block; overflow: hidden; }
+.city img { width: 100%; height: 100%; object-fit: cover; }
+.cafe { grid-row: 2 / span 2; } .cafe picture { height: 100%; }
+.gate img { aspect-ratio: 1400 / 860; }
 
 /* ---- the studio ---- */
 .studio { position: relative; display: grid; grid-template-columns: 1fr 1fr; align-items: center; min-height: 100svh; background: linear-gradient(var(--night), var(--indigo) 40%, var(--night)); }
@@ -71,7 +70,7 @@ footer { padding: 34px var(--edge) 44px; display: flex; flex-wrap: wrap; gap: 12
 
 /* pictures move a little while they pass by, where the browser can do it */
 @supports (animation-timeline: view()) { @media (prefers-reduced-motion: no-preference) {
-  .purris img { animation: drift linear both; animation-timeline: view(); }
+  .city img { animation: drift linear both; animation-timeline: view(); }
   @keyframes drift { from { transform: scale(1.12) translateY(-3%); } to { transform: scale(1.02) translateY(3%); } }
 } }
 
@@ -79,10 +78,7 @@ footer { padding: 34px var(--edge) 44px; display: flex; flex-wrap: wrap; gap: 12
 @media (max-width: 800px) {
   .top nav { display: none; }
   .brand img { width: 38px; }
-  .purris { display: block; }
-  .purris figure { margin-top: 52px; }
-  .car { margin-left: calc(var(--edge) * -1); } .car picture { border-radius: 0; } .car figcaption { padding-left: var(--edge); }
-  .gate { width: auto; } .cafe { position: static; }
+  .city { display: block; } .city figure { margin-top: 10px; } .city .words { margin-bottom: 32px; }
   .studio { display: block; } .studio .words { padding: 0 var(--edge) 40px; }
   .fountain { display: block; height: 100vw; } .fountain img { -webkit-mask: linear-gradient(transparent, #000 25% 72%, transparent); mask: linear-gradient(transparent, #000 25% 72%, transparent); }
 }
