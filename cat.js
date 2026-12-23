@@ -1,5 +1,6 @@
 // The studio's cat in 3D, built from the pixels of the logo. It turns to your pointer, looks at it and blinks.
 // Plain WebGL 2, no library. Without WebGL, or if you prefer less motion, the picture of it stays.
+const room = 1.6;   // the canvas is this much bigger than the cat's place (see .cat canvas in site.css), so a jump never leaves it
 export async function cat(canvas, { still = false } = {}) {
   const gl = canvas.getContext("webgl2", { alpha: true, antialias: true, premultipliedAlpha: true }); if (!gl) return false;
   const pic = new Image(); pic.src = new URL("img/cat-logo.png", import.meta.url); await pic.decode();
@@ -74,7 +75,7 @@ export async function cat(canvas, { still = false } = {}) {
 
   const goal = { x: 0, y: 0 }, now = { x: 0, y: 0 }; let blinkAt = 1800, hop = -9999, visible = true, running = false, moved = -9999;
   const point = e => { const b = canvas.getBoundingClientRect(); goal.x = Math.max(-1, Math.min(1, (e.clientX - b.left - b.width / 2) / (innerWidth * .5))); goal.y = Math.max(-1, Math.min(1, (e.clientY - b.top - b.height * .55) / (innerHeight * .5))); moved = performance.now(); };
-  if (!still) { addEventListener("pointermove", point, { passive: true }); addEventListener("pointerdown", point, { passive: true }); canvas.addEventListener("click", () => { hop = performance.now(); blinkAt = hop + 40; }); }
+  if (!still) { addEventListener("pointermove", point, { passive: true }); addEventListener("pointerdown", point, { passive: true }); canvas.parentElement.addEventListener("click", () => { hop = performance.now(); blinkAt = hop + 40; }); }
   function frame(t) {
     running = !still && visible && !document.hidden;
     const k = Math.min(devicePixelRatio || 1, 2), w = Math.round(canvas.clientWidth * k), h = Math.round(canvas.clientHeight * k); if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
@@ -84,7 +85,7 @@ export async function cat(canvas, { still = false } = {}) {
     look(Math.round(goal.x * 2.4), 0, Math.round(open * 5) / 5);
     const j = (t - hop) / 520, up = j > 0 && j < 1 ? Math.sin(j * Math.PI) * 5 : 0, sq = j > 0 && j < 1.35 ? 1 - Math.cos(j * Math.PI * 2) * .05 * (1.35 - j) : 1;
     const ry = still ? -.38 : now.x * .62 + Math.sin(t / 1900) * .05, rx = still ? .10 : now.y * .34 + Math.sin(t / 1500) * .03, cy = Math.cos(ry), sy = Math.sin(ry), cx = Math.cos(rx), sx = Math.sin(rx);
-    const turn = [cy, sx * sy, -cx * sy, 0, cx, sx, sy, -sx * cy, cx * cy], far = 150, f = 1 / Math.tan(.225), a = w / h;
+    const turn = [cy, sx * sy, -cx * sy, 0, cx, sx, sy, -sx * cy, cx * cy], far = 150, f = 1 / Math.tan(.225) / room, a = w / h;
     gl.viewport(0, 0, w, h); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
     gl.uniformMatrix3fv(u.turn, false, turn); gl.uniform1f(u.squash, sq); gl.uniform3f(u.eyeAt, 0, 0, far);
     const N = 40, F = 300, y = up + (still ? 0 : Math.sin(t / 1500) * .6); gl.uniformMatrix4fv(u.view, false, [f / a, 0, 0, 0, 0, f, 0, 0, 0, 0, -(F + N) / (F - N), -1, 0, f * y, (far * (F + N) - 2 * F * N) / (F - N), far]);
