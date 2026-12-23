@@ -5,8 +5,8 @@ The website of Bitnomaly Gaming Studio. Plain HTML, CSS and a little JavaScript.
 | File | What it is |
 |---|---|
 | `index.html` | The start page: the studio |
-| `games/index.html` | All games of the studio, one card per game |
-| `games/alley-purrsuit/index.html` | One page per game, with pictures from the game |
+| `games/index.html` | The games of the studio. Every game is a full section, the next one follows below |
+| `games/alley-purrsuit/index.html` | The old address, only forwards to the Games page |
 | `site.css` | Colours, buttons and all pages. A game's page has its own colours (`.alley`) |
 | `site.js` | The picture viewer on a game's page |
 | `cat.js` | The studio's cat in 3D, built from the pixels of `img/cat-logo.png` |

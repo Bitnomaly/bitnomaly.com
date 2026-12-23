@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Games | Bitnomaly Gaming Studio</title>
-<meta name="description" content="The games of Bitnomaly Gaming Studio. Alley Purrsuit, an asymmetric chase game with horror elements, comes to PC in 2027.">
-<meta name="theme-color" content="#170c38">
+<title>Alley Purrsuit | Bitnomaly Gaming Studio</title>
+<meta name="description" content="Alley Purrsuit is an asymmetric chase game with horror elements for PC, coming in 2027. One Hunter. Four Prey. Paris at night.">
+<meta name="theme-color" content="#0b1230">
 <link rel="canonical" href="https://bitnomaly.com/games/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bitnomaly Gaming Studio">
-<meta property="og:title" content="Games">
-<meta property="og:description" content="The games of Bitnomaly Gaming Studio. Alley Purrsuit, an asymmetric chase game with horror elements, comes to PC in 2027.">
+<meta property="og:title" content="Alley Purrsuit">
+<meta property="og:description" content="Alley Purrsuit is an asymmetric chase game with horror elements for PC, coming in 2027. One Hunter. Four Prey. Paris at night.">
 <meta property="og:url" content="https://bitnomaly.com/games/">
-<meta property="og:image" content="https://bitnomaly.com/img/preview-studio.jpg">
+<meta property="og:image" content="https://bitnomaly.com/img/preview-alley-purrsuit.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The black cat of Bitnomaly Gaming Studio above the studio's name">
+<meta property="og:image:alt" content="The square at night in Alley Purrsuit">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
@@ -28,6 +28,27 @@
    "url": "https://bitnomaly.com/",
    "logo": "https://bitnomaly.com/img/logo-512.png",
    "description": "Makers of Alley Purrsuit."
+  },
+  {
+   "@type": "VideoGame",
+   "@id": "https://bitnomaly.com/games/#alley-purrsuit",
+   "name": "Alley Purrsuit",
+   "url": "https://bitnomaly.com/games/",
+   "description": "An asymmetric chase game with horror elements. One Hunter. Four Prey. Paris at night.",
+   "image": "https://bitnomaly.com/img/square-at-night-1920.webp",
+   "gamePlatform": "PC",
+   "playMode": "https://schema.org/MultiPlayer",
+   "numberOfPlayers": {
+    "@type": "QuantitativeValue",
+    "value": 5
+   },
+   "datePublished": "2027",
+   "author": {
+    "@id": "https://bitnomaly.com/#studio"
+   },
+   "publisher": {
+    "@id": "https://bitnomaly.com/#studio"
+   }
   }
  ]
 }
@@ -35,9 +56,9 @@
 <link rel="icon" href="../img/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="../img/touch-icon.png">
 <link rel="preload" href="../fonts/lilita-one.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="../site.css?v=b1f51186">
+<link rel="stylesheet" href="../site.css?v=7d8efa00">
 </head>
-<body>
+<body class="alley">
 <header class="top">
   <a class="brand" href="../"><img src="../img/cat-logo.png" width="56" height="59" alt=""><span>Bitnomaly<small>Gaming Studio</small></span></a>
   <nav aria-label="Pages">
@@ -46,18 +67,39 @@
   </nav>
 </header>
 
-<main class="wrap">
-  <h1>Our games</h1>
-  <a class="card" href="alley-purrsuit/">
-    <div class="pic"><picture><source type="image/avif" srcset="../img/toy-shop-480.avif 480w, ../img/toy-shop-1280.avif 1280w, ../img/toy-shop-1920.avif 1920w, ../img/toy-shop-2560.avif 2560w" sizes="(max-width: 980px) 100vw, 60vw"><img src="../img/toy-shop-1280.webp" srcset="../img/toy-shop-480.webp 480w, ../img/toy-shop-1280.webp 1280w, ../img/toy-shop-1920.webp 1920w, ../img/toy-shop-2560.webp 2560w" sizes="(max-width: 980px) 100vw, 60vw" width="1280" height="720" alt="A blue and red toy shop at dusk, with toy soldiers at the door and a bicycle in front"></picture></div>
-    <div class="info">
-      <h2>Alley Purrsuit</h2>
-      <ul class="tags"><li>2027</li><li>PC</li><li>1 against 4</li></ul>
-      <p>An asymmetric chase game with horror elements.</p>
-      <span class="btn go">See the game <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 3.4c0-1.6 1.7-2.6 3.1-1.8l13 8.6c1.3.8 1.3 2.8 0 3.6l-13 8.6c-1.4.8-3.1-.2-3.1-1.8z"/></svg></span>
+<main class="games">
+  <h1 class="hidden">Our games</h1>
+<section class="wrap game alley" id="alley-purrsuit" aria-label="Alley Purrsuit">
+  <div>
+    <div class="screen">
+      <button class="btn arrow back" type="button" aria-label="Picture before"><svg viewBox="0 0 24 24" aria-hidden="true"><path transform="matrix(-1 0 0 1 24 0)" d="M5.5 3.4c0-1.6 1.7-2.6 3.1-1.8l13 8.6c1.3.8 1.3 2.8 0 3.6l-13 8.6c-1.4.8-3.1-.2-3.1-1.8z"/></svg></button>
+      <div class="reel" tabindex="-1">
+        <button type="button" data-big="../img/square-at-night-1920.webp" aria-label="Show this picture big"><picture><source type="image/avif" srcset="../img/square-at-night-480.avif 480w, ../img/square-at-night-1280.avif 1280w, ../img/square-at-night-1920.avif 1920w" sizes="(max-width: 980px) 100vw, 62vw"><img src="../img/square-at-night-1280.webp" srcset="../img/square-at-night-480.webp 480w, ../img/square-at-night-1280.webp 1280w, ../img/square-at-night-1920.webp 1920w" sizes="(max-width: 980px) 100vw, 62vw" width="1280" height="720" alt="The square at night, with a running fountain, a red car and warm street lamps under a big moon"></picture></button>
+        <button type="button" data-big="../img/toy-shop-2560.webp" aria-label="Show this picture big"><picture><source type="image/avif" srcset="../img/toy-shop-480.avif 480w, ../img/toy-shop-1280.avif 1280w, ../img/toy-shop-1920.avif 1920w, ../img/toy-shop-2560.avif 2560w" sizes="(max-width: 980px) 100vw, 62vw"><img src="../img/toy-shop-1280.webp" srcset="../img/toy-shop-480.webp 480w, ../img/toy-shop-1280.webp 1280w, ../img/toy-shop-1920.webp 1920w, ../img/toy-shop-2560.webp 2560w" sizes="(max-width: 980px) 100vw, 62vw" width="1280" height="720" alt="A blue and red toy shop at dusk, with toy soldiers at the door and a bicycle in front" loading="lazy"></picture></button>
+        <button type="button" data-big="../img/theatre-2560.webp" aria-label="Show this picture big"><picture><source type="image/avif" srcset="../img/theatre-480.avif 480w, ../img/theatre-1280.avif 1280w, ../img/theatre-1920.avif 1920w, ../img/theatre-2560.avif 2560w" sizes="(max-width: 980px) 100vw, 62vw"><img src="../img/theatre-1280.webp" srcset="../img/theatre-480.webp 480w, ../img/theatre-1280.webp 1280w, ../img/theatre-1920.webp 1920w, ../img/theatre-2560.webp 2560w" sizes="(max-width: 980px) 100vw, 62vw" width="1280" height="720" alt="A small theatre at dusk, with two golden masks above the red doors" loading="lazy"></picture></button>
+        <button type="button" data-big="../img/cafe-2560.webp" aria-label="Show this picture big"><picture><source type="image/avif" srcset="../img/cafe-480.avif 480w, ../img/cafe-1280.avif 1280w, ../img/cafe-1920.avif 1920w, ../img/cafe-2560.avif 2560w" sizes="(max-width: 980px) 100vw, 62vw"><img src="../img/cafe-1280.webp" srcset="../img/cafe-480.webp 480w, ../img/cafe-1280.webp 1280w, ../img/cafe-1920.webp 1920w, ../img/cafe-2560.webp 2560w" sizes="(max-width: 980px) 100vw, 62vw" width="1280" height="720" alt="A green and white café at dusk, with a table, a chair and a striped umbrella in front" loading="lazy"></picture></button>
+      </div>
+      <button class="btn arrow on" type="button" aria-label="Next picture"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 3.4c0-1.6 1.7-2.6 3.1-1.8l13 8.6c1.3.8 1.3 2.8 0 3.6l-13 8.6c-1.4.8-3.1-.2-3.1-1.8z"/></svg></button>
     </div>
-  </a>
+    <div class="thumbs">
+      <button type="button" aria-label="Picture 1"><img src="../img/square-at-night-480.webp" width="480" height="270" alt=""></button>
+      <button type="button" aria-label="Picture 2"><img src="../img/toy-shop-480.webp" width="480" height="270" alt=""></button>
+      <button type="button" aria-label="Picture 3"><img src="../img/theatre-480.webp" width="480" height="270" alt=""></button>
+      <button type="button" aria-label="Picture 4"><img src="../img/cafe-480.webp" width="480" height="270" alt=""></button>
+    </div>
+  </div>
+  <div class="about">
+    <h2>Alley<br>Purrsuit</h2>
+    <ul class="tags"><li>2027</li><li>PC</li><li>1 against 4</li></ul>
+    <p class="lead">An asymmetric chase game with horror elements.</p>
+    <p><span>The Prey deplete the power grid by playing small games, such as a claw machine and a dance station.</span> <span>The Hunter tries to catch them.</span></p><p><span>When the power is off, the Prey only have their headlamps.</span> <span>They have to open a gate and get out.</span></p>
+    <!-- Place for the wishlist button, as soon as there is a link:
+    <a class="btn go big" href="LINK">Wishlist on Steam</a> -->
+  </div>
+</section>
 </main>
+<dialog aria-label="Big picture"><img src="data:," alt=""></dialog>
+<script type="module" src="../site.js?v=c5432c7f"></script>
 <footer><!-- Place for a contact address, the imprint and the privacy page. Empty until it is decided:
 <a href="/imprint/">Imprint</a> <a href="/privacy/">Privacy</a> --></footer>
 </body>
