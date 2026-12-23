@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Alley Purrsuit | Bitnomaly Gaming Studio</title>
-<meta name="description" content="Alley Purrsuit is an asymmetric chase game with horror elements for PC, in development at the independent studio Bitnomaly Gaming Studio. One Hunter against four Prey in Paris at night.">
-<meta name="theme-color" content="#0b0a1c">
+<title>Bitnomaly Gaming Studio</title>
+<meta name="description" content="Bitnomaly Gaming Studio is an independent game studio. One of our games is Alley Purrsuit, coming to PC in 2027.">
+<meta name="theme-color" content="#170c38">
 <link rel="canonical" href="https://bitnomaly.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bitnomaly Gaming Studio">
-<meta property="og:title" content="Alley Purrsuit">
-<meta property="og:description" content="An asymmetric chase game with horror elements for PC. One Hunter. Four Prey. Paris at night.">
+<meta property="og:title" content="Bitnomaly Gaming Studio">
+<meta property="og:description" content="Bitnomaly Gaming Studio is an independent game studio. One of our games is Alley Purrsuit, coming to PC in 2027.">
 <meta property="og:url" content="https://bitnomaly.com/">
-<meta property="og:image" content="https://bitnomaly.com/img/preview.jpg">
+<meta property="og:image" content="https://bitnomaly.com/img/preview-studio.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The name Alley Purrsuit over a cartoon square in Paris at dusk">
+<meta property="og:image:alt" content="The black cat of Bitnomaly Gaming Studio above the studio's name">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
@@ -38,26 +38,6 @@
    "publisher": {
     "@id": "https://bitnomaly.com/#studio"
    }
-  },
-  {
-   "@type": "VideoGame",
-   "@id": "https://bitnomaly.com/#game",
-   "name": "Alley Purrsuit",
-   "url": "https://bitnomaly.com/",
-   "description": "An asymmetric chase game with horror elements for PC. One Hunter against four Prey in Paris at night. In development.",
-   "image": "https://bitnomaly.com/img/preview.jpg",
-   "gamePlatform": "PC",
-   "playMode": "https://schema.org/MultiPlayer",
-   "numberOfPlayers": {
-    "@type": "QuantitativeValue",
-    "value": 5
-   },
-   "author": {
-    "@id": "https://bitnomaly.com/#studio"
-   },
-   "publisher": {
-    "@id": "https://bitnomaly.com/#studio"
-   }
   }
  ]
 }
@@ -65,98 +45,51 @@
 <link rel="icon" href="img/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="img/touch-icon.png">
 <link rel="preload" href="fonts/lilita-one.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="style.css">
-<script>document.documentElement.className = "js"</script>
-<script src="night.js" defer></script>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-
 <header class="top">
-  <a class="brand" href="#top"><img src="img/cat.webp" width="448" height="472" alt=""><span>Bitnomaly Gaming Studio</span></a>
-  <nav aria-label="Page">
-    <a href="#game">The game</a>
-    <a href="#city">The city</a>
-    <a href="#studio">The studio</a>
+  <a class="brand" href="./"><img src="img/cat-logo.png" width="56" height="59" alt=""><span>Bitnomaly<small>Gaming Studio</small></span></a>
+  <nav aria-label="Pages">
+    <a class="btn" href="./" aria-current="page">Home</a>
+    <a class="btn" href="games/">Games</a>
   </nav>
 </header>
 
-<main>
-<!-- One long shot: evening, then the story, then the power goes out. night.js moves it while you scroll -->
-<section class="shot" id="top">
-  <div class="stage">
-    <picture class="plate">
-      <source media="(max-aspect-ratio: 4/5)" type="image/avif" srcset="img/square-phone-828.avif 828w, img/square-phone-1296.avif 1296w" sizes="100vw">
-      <source media="(max-aspect-ratio: 4/5)" type="image/webp" srcset="img/square-phone-828.webp 828w, img/square-phone-1296.webp 1296w" sizes="100vw">
-      <source type="image/avif" srcset="img/square-1280.avif 1280w, img/square-1920.avif 1920w, img/square-2560.avif 2560w, img/square-3840.avif 3840w" sizes="max(100vw, 178vh)">
-      <img src="img/square-1920.webp" srcset="img/square-1280.webp 1280w, img/square-1920.webp 1920w, img/square-2560.webp 2560w, img/square-3840.webp 3840w" sizes="max(100vw, 178vh)" width="3840" height="2160" fetchpriority="high" alt="A cartoon square in Paris at dusk: a fountain, warm street lamps, a café and a red car on wet cobblestones">
-    </picture>
-    <canvas aria-hidden="true"></canvas>
-    <div class="shade" aria-hidden="true"></div>
-
-    <div class="act one">
-      <h1>Alley <br>Purrsuit</h1>
-      <p><span>One Hunter.</span> <span>Four Prey.</span> <span>Paris at night.</span></p>
-      <a class="button" href="#game">How it works</a>
-      <!-- Place for the wishlist button. When there's a link, it takes the place of the button above:
-      <a class="button" href="LINK">Wishlist on Steam</a> -->
-    </div>
-    <div class="act two" id="game">
-      <h2>Shut down the power</h2>
-      <p>The Prey switch off five power boxes by playing small games, such as a claw machine and a dance station. The Hunter tries to catch them.</p>
-    </div>
-    <div class="act three">
-      <h2>Escape in the dark</h2>
-      <p>When the power is off, the Prey only have their headlamps. They have to open a gate and get out.</p>
-    </div>
-  </div>
-</section>
-
-<!-- Place for the cast, as soon as the renders are there (see-through pictures, same light). Styles are ready:
-<section class="cast" id="cast">
-  <h2>The characters</h2>
-  <ul>
-    <li><img src="img/cast-1.webp" alt="" loading="lazy"></li>
-  </ul>
-</section> -->
-
-<section class="city" id="city">
-  <div class="words">
-    <h2>The city</h2>
-    <p>Every match takes place in a cartoon version of Paris.</p>
-  </div>
-  <!-- Three places for pictures: one tall, two wide. Any size works, the picture fills its place.
-       To swap one, change the file names and the description in its figure -->
-  <figure class="cafe">
-    <picture><source type="image/avif" srcset="img/cafe-640.avif 640w, img/cafe-1100.avif 1100w" sizes="(max-width: 800px) 100vw, 44vw">
-    <img src="img/cafe-1100.webp" srcset="img/cafe-640.webp 640w, img/cafe-1100.webp 1100w" sizes="(max-width: 800px) 100vw, 44vw" width="1100" height="1340" loading="lazy" alt="A café with striped umbrellas and a large wheel of cheese on a cart"></picture>
-  </figure>
-  <figure class="car">
-    <picture><source type="image/avif" srcset="img/car-640.avif 640w, img/car-1510.avif 1510w" sizes="(max-width: 800px) 100vw, 56vw">
-    <img src="img/car-1510.webp" srcset="img/car-640.webp 640w, img/car-1510.webp 1510w" sizes="(max-width: 800px) 100vw, 56vw" width="1510" height="880" loading="lazy" alt="A small red car with its headlights on, parked on wet cobblestones"></picture>
-  </figure>
-  <figure class="gate">
-    <picture><source type="image/avif" srcset="img/gate-640.avif 640w, img/gate-1400.avif 1400w" sizes="(max-width: 800px) 100vw, 56vw">
-    <img src="img/gate-1400.webp" srcset="img/gate-640.webp 640w, img/gate-1400.webp 1400w" sizes="(max-width: 800px) 100vw, 56vw" width="1400" height="860" loading="lazy" alt="An iron gate with a cat on top and the word Purris, in front of a pink evening sky"></picture>
-  </figure>
-</section>
-
-<section class="studio" id="studio">
-  <div class="words">
-    <img class="cat" src="img/cat.webp" width="448" height="472" loading="lazy" alt="The Bitnomaly cat">
-    <h2>Bitnomaly Gaming Studio</h2>
-    <p>We're an independent game studio. We're making Alley Purrsuit, an asymmetric chase game with horror elements for PC. It's&nbsp;in&nbsp;development.</p>
-    <!-- Contact. When there's an approved address, put it here:
-    <p><a href="mailto:ADDRESS">ADDRESS</a></p> -->
-  </div>
-  <picture class="fountain"><source type="image/avif" srcset="img/fountain-640.avif 640w, img/fountain-830.avif 830w" sizes="(max-width: 800px) 100vw, 45vw">
-  <img src="img/fountain-830.webp" srcset="img/fountain-640.webp 640w, img/fountain-830.webp 830w" sizes="(max-width: 800px) 100vw, 45vw" width="830" height="890" loading="lazy" alt="The fountain on the square, with bright blue water"></picture>
-</section>
+<main class="home">
+  <h1 class="sign">
+    <span class="hidden">Bitnomaly Gaming Studio</span>
+    <span class="cat"><img src="img/cat-3d.webp" width="900" height="900" alt=""><canvas aria-hidden="true"></canvas></span>
+    <svg viewBox="0 0 1000 352" aria-hidden="true">
+      <defs>
+        <path id="arc" d="M-30 158Q500 250 1030 158"/><path id="arc2" d="M200 300Q500 353 800 300"/>
+        <linearGradient id="letters" x1="0" y1="0" x2="0" y2="1"><stop offset=".1" stop-color="#fff"/><stop offset=".55" stop-color="#fdeedd"/><stop offset="1" stop-color="#c7a8ff"/></linearGradient>
+        <linearGradient id="band" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#a9f98a"/><stop offset="1" stop-color="#49c948"/></linearGradient>
+      </defs>
+      <g font-family="Lilita, sans-serif" stroke-linejoin="round">
+        <g fill="#227f38" stroke="#0d0820" stroke-width="9"><path d="M212 246l-84-8 34 38-30 34 84 10z"/><path d="M788 246l84-8-34 38 30 34-84 10z"/></g>
+        <g font-size="186" letter-spacing="5">
+          <text stroke="#0d0820" stroke-width="38" fill="#0d0820" transform="translate(0 15)"><textPath href="#arc" startOffset="50%" text-anchor="middle">BITNOMALY</textPath></text>
+          <text stroke="#0d0820" stroke-width="34" fill="#0d0820"><textPath href="#arc" startOffset="50%" text-anchor="middle">BITNOMALY</textPath></text>
+          <text stroke="#6a38e8" stroke-width="13" fill="#6a38e8" transform="translate(0 11)"><textPath href="#arc" startOffset="50%" text-anchor="middle">BITNOMALY</textPath></text>
+          <text stroke="#6a38e8" stroke-width="13" fill="#6a38e8" transform="translate(0 5)"><textPath href="#arc" startOffset="50%" text-anchor="middle">BITNOMALY</textPath></text>
+          <text fill="url(#letters)" stroke="#fff" stroke-width="3"><textPath href="#arc" startOffset="50%" text-anchor="middle">BITNOMALY</textPath></text>
+        </g>
+        <path d="M188 238Q500 294 812 238L812 318Q500 374 188 318Z" fill="url(#band)" stroke="#0d0820" stroke-width="10"/>
+        <path d="M200 249Q500 303 800 249" fill="none" stroke="#e6ffd6" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+        <text font-size="60" letter-spacing="7" fill="#0f2c16"><textPath href="#arc2" startOffset="50%" text-anchor="middle">GAMING STUDIO</textPath></text>
+      </g>
+    </svg>
+  </h1>
+  <p>We're an independent game studio.</p>
+  <a class="btn go big" href="games/">Our games <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 3.4c0-1.6 1.7-2.6 3.1-1.8l13 8.6c1.3.8 1.3 2.8 0 3.6l-13 8.6c-1.4.8-3.1-.2-3.1-1.8z"/></svg></a>
 </main>
-
-<footer>
-  <span>Bitnomaly Gaming Studio</span>
-  <!-- Place for the imprint and the privacy page. Empty until it is decided:
-  <a href="imprint.html">Imprint</a> <a href="privacy.html">Privacy</a> -->
-</footer>
+<script type="module">
+import { cat } from "./cat.js";
+const box = document.querySelector(".cat"), still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (!still && await cat(box.querySelector("canvas"))) box.classList.add("on");
+</script>
+<footer><!-- Place for a contact address, the imprint and the privacy page. Empty until it is decided:
+<a href="/imprint/">Imprint</a> <a href="/privacy/">Privacy</a> --></footer>
 </body>
 </html>

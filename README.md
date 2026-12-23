@@ -1,15 +1,18 @@
 # bitnomaly.com
 
-The website of Bitnomaly Gaming Studio. Plain HTML, CSS and a little JavaScript. No framework, no build step, no cookies, nothing from other servers.
+The website of Bitnomaly Gaming Studio. Plain HTML, CSS and a little JavaScript. No framework, no cookies, nothing from other servers.
 
 | File | What it is |
 |---|---|
-| `index.html` | All texts. Places for the cast, game pictures, a wishlist button and a contact address are prepared as comments |
-| `style.css` | Colours and sizes at the top, then one part per section |
-| `night.js` | The long shot at the top: depth, flickering lamps, moving water, and the blackout while scrolling |
-| `img/` | Renders of our own 3D square, each in several sizes as AVIF and WebP. `square-map.webp` tells `night.js` what is near, what is a lamp and what is water |
-| `robots.txt`, `sitemap.xml`, the long `.txt` name | For search engines. The long one belongs to IndexNow |
-| `CNAME` | The address of the page |
+| `index.html` | The start page: the studio |
+| `games/index.html` | All games of the studio, one card per game |
+| `games/alley-purrsuit/index.html` | One page per game, with pictures from the game |
+| `site.css` | Colours, buttons and all pages. A game's page has its own colours (`.alley`) |
+| `site.js` | The picture viewer on a game's page |
+| `cat.js` | The studio's cat in 3D, built from the pixels of `img/cat-logo.png` |
+| `img/` | Pictures in several sizes, as AVIF and WebP |
 | `fonts/` | Lilita One and Montserrat, both under the SIL Open Font License (texts included) |
+| `robots.txt`, `sitemap.xml`, the long `.txt` name | For search engines |
+| `CNAME` | The address of the page |
 
-**To look at it on your PC:** run `python -m http.server 8123` in this folder and open http://localhost:8123. Opening the file directly shows it without the moving picture.
+**To look at it on your PC:** run `python -m http.server 8123` in this folder and open http://localhost:8123.
